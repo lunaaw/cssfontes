@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jomhuria&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sancreek&display=swap');
+body{
+  text-align: center;
+}
+h2{
+  font-family: "Sancreek", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#totoso{
+ 
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+.tataruga{
+  border: 8px;
+  border-radius: 10px;
+  width: 650px;
+  height: 350px;
+  margin-left: 300px;
+  margin-right: 500px;
+  background-color: chartreuse;
+  font-family: "Jomhuria", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 150%;
+  padding: 16px;;
+}
+
+.rata-bailarina{
+    border: 8px;
+  border-radius: 10px;
+  width: 650px;
+  height: 350px;
+  margin-left: 300px;
+  margin-right: 500px;
+  padding: 16px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  background-color: pink;
+  font-family: "Jomhuria", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 150%;
+}
+.sid-o-cientista{
+    border: 8px;
+  border-radius: 10px;
+  width: 650px;
+  height: 350px;
+  margin-left: 300px;
+  margin-right: 500px;
+  padding: 16px;
+  background-color: blanchedalmond;
+  font-family: "Jomhuria", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 150%;
+}
